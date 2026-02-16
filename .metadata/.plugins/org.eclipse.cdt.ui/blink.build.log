@@ -1,0 +1,5 @@
+cmake --build . -- -v
+permission denied
+CMake Error: Generator: build tool execution failed, command was:  -v
+Build complete (0 errors, 0 warnings): /Users/Eliot/Desktop/Test_ESP32_Sketch/blink/build
+Total time taken to build the project: 732 ms

@@ -1,0 +1,352 @@
+!SESSION 2026-02-15 13:05:45.009 -----------------------------------------------
+eclipse.buildId=unknown
+java.version=21.0.6
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=macosx, ARCH=aarch64, WS=cocoa, NL=en_US
+Command-line arguments:  -os macosx -ws cocoa -arch aarch64
+
+!ENTRY org.eclipse.launchbar.core 2 0 2026-02-15 13:06:05.791
+!MESSAGE Enablement expression is missing for descriptor type com.espressif.idf.debug.gdbjtag.openocd.descriptorType
+
+!ENTRY org.eclipse.launchbar.core 2 0 2026-02-15 13:06:05.792
+!MESSAGE Enablement expression is missing for config provider for com.espressif.idf.debug.gdbjtag.openocd.descriptorType
+
+!ENTRY org.eclipse.launchbar.core 2 0 2026-02-15 13:06:05.792
+!MESSAGE Enablement expression is missing for config provider for com.espressif.idf.launch.serial.core.idf.descriptorType
+
+!ENTRY org.eclipse.launchbar.core 2 0 2026-02-15 13:06:05.792
+!MESSAGE Enablement expression is missing for descriptor type com.espressif.idf.launch.serial.core.idf.descriptorType
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:06:05.850
+!MESSAGE Watcher added to the directory: /Users/Eliot/.espressif/tools/
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:06:06.136
+!MESSAGE ESP-IDF path is null or empty, cannot read targets
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:06:06.137
+!MESSAGE Dynamically loaded 0 toolchain elements from ESP-IDF
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:06:06.387
+!MESSAGE ESP-IDF path is null or empty, cannot read targets
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:06:06.387
+!MESSAGE Dynamically loaded 0 toolchain elements from ESP-IDF
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:06:06.387
+!MESSAGE Initializing toolchain...
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:06:06.387
+!MESSAGE idf_tools.py path: null/tools/idf_tools.py
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:06:06.387
+!MESSAGE idf_tools.py path doesn't exist
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:06:06.388
+!MESSAGE [/usr/bin:/bin:/usr/sbin:/sbin]
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:06:06.817
+!MESSAGE testRun: null
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:06:06.818
+!MESSAGE Updating environment variables with key:EIM_PATH value:/Applications/eim.app/Contents/MacOS/eim
+
+!ENTRY org.eclipse.ui 4 0 2026-02-15 13:06:06.819
+!MESSAGE Unhandled event loop exception
+!STACK 0
+java.lang.IllegalArgumentException: Argument cannot be null
+	at org.eclipse.swt.SWT.error(SWT.java:4931)
+	at org.eclipse.swt.SWT.error(SWT.java:4865)
+	at org.eclipse.swt.SWT.error(SWT.java:4836)
+	at org.eclipse.swt.widgets.Dialog.error(Dialog.java:202)
+	at org.eclipse.swt.widgets.Dialog.checkParent(Dialog.java:168)
+	at org.eclipse.swt.widgets.Dialog.<init>(Dialog.java:131)
+	at org.eclipse.swt.widgets.MessageBox.<init>(MessageBox.java:106)
+	at com.espressif.idf.ui.tools.EspressifToolStartup.lambda$5(EspressifToolStartup.java:305)
+	at org.eclipse.ui.internal.PendingSyncExec.run(PendingSyncExec.java:68)
+	at org.eclipse.ui.internal.UILockListener.doPendingWork(UILockListener.java:166)
+	at org.eclipse.swt.widgets.RunnableLock.run(RunnableLock.java:40)
+	at org.eclipse.swt.widgets.Synchronizer.runAsyncMessages(Synchronizer.java:132)
+	at org.eclipse.swt.widgets.Display.runAsyncMessages(Display.java:4382)
+	at org.eclipse.swt.widgets.Display.readAndDispatch(Display.java:4005)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine$5.run(PartRenderingEngine.java:1147)
+	at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:339)
+	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.run(PartRenderingEngine.java:1038)
+	at org.eclipse.e4.ui.internal.workbench.E4Workbench.createAndRunUI(E4Workbench.java:153)
+	at org.eclipse.ui.internal.Workbench.lambda$3(Workbench.java:677)
+	at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:339)
+	at org.eclipse.ui.internal.Workbench.createAndRunWorkbench(Workbench.java:583)
+	at org.eclipse.ui.PlatformUI.createAndRunWorkbench(PlatformUI.java:173)
+	at org.eclipse.ui.internal.ide.application.IDEApplication.start(IDEApplication.java:185)
+	at org.eclipse.equinox.internal.app.EclipseAppHandle.run(EclipseAppHandle.java:219)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.runApplication(EclipseAppLauncher.java:149)
+	at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.start(EclipseAppLauncher.java:115)
+	at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:467)
+	at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:298)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.eclipse.equinox.launcher.Main.invokeFramework(Main.java:615)
+	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:563)
+	at org.eclipse.equinox.launcher.Main.run(Main.java:1415)
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:06:15.945
+!MESSAGE PATH=/Users/Eliot/.espressif/tools/esp-clang/esp-19.1.2_20250312/esp-clang/bin:/Users/Eliot/.espressif/tools/esp-rom-elfs/20241011/:/Users/Eliot/.espressif/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin:/Users/Eliot/.espressif/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/esp32ulp-elf/bin:/Users/Eliot/.espressif/tools/openocd-esp32/v0.12.0-esp32-20250707/openocd-esp32/bin:/Users/Eliot/.espressif/tools/riscv32-esp-elf-gdb/16.3_20250913/riscv32-esp-elf-gdb/bin:/Users/Eliot/.espressif/tools/riscv32-esp-elf/esp-14.2.0_20251107/riscv32-esp-elf/bin:/Users/Eliot/.espressif/tools/riscv32-esp-elf/esp-14.2.0_20251107/riscv32-esp-elf/riscv32-esp-elf/bin:/Users/Eliot/.espressif/tools/xtensa-esp-elf-gdb/16.3_20250913/xtensa-esp-elf-gdb/bin:/Users/Eliot/.espressif/tools/xtensa-esp-elf/esp-14.2.0_20251107/xtensa-esp-elf/bin:/Users/Eliot/.espressif/tools/xtensa-esp-elf/esp-14.2.0_20251107/xtensa-esp-elf/xtensa-esp-elf/bin:/Users/Eliot/.espressif/tools/python/v5.5.2/venv/bin
+SYSTEM_PATH=/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin:/opt/local/bin:/opt/local/sbin:/Users/Eliot/.espressif/tools
+ESP_IDF_VERSION=5.5
+IDF_TOOLS_PATH=/Users/Eliot/.espressif/tools
+IDF_PATH=/Users/Eliot/.espressif/v5.5.2/esp-idf
+ESP_ROM_ELF_DIR=/Users/Eliot/.espressif/tools/esp-rom-elfs/20241011
+OPENOCD_SCRIPTS=/Users/Eliot/.espressif/tools/openocd-esp32/v0.12.0-esp32-20250707/openocd-esp32/share/openocd/scripts
+IDF_PYTHON_ENV_PATH=/Users/Eliot/.espressif/tools/python/v5.5.2/venv
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:06:15.946
+!MESSAGE Processing output from activation script
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:06:15.946
+!MESSAGE Setting up IDE environment variables
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:06:15.947
+!MESSAGE Updating environment variables with key:PATH value:/Users/Eliot/.espressif/tools/esp-clang/esp-19.1.2_20250312/esp-clang/bin:/Users/Eliot/.espressif/tools/esp-rom-elfs/20241011/:/Users/Eliot/.espressif/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin:/Users/Eliot/.espressif/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/esp32ulp-elf/bin:/Users/Eliot/.espressif/tools/openocd-esp32/v0.12.0-esp32-20250707/openocd-esp32/bin:/Users/Eliot/.espressif/tools/riscv32-esp-elf-gdb/16.3_20250913/riscv32-esp-elf-gdb/bin:/Users/Eliot/.espressif/tools/riscv32-esp-elf/esp-14.2.0_20251107/riscv32-esp-elf/bin:/Users/Eliot/.espressif/tools/riscv32-esp-elf/esp-14.2.0_20251107/riscv32-esp-elf/riscv32-esp-elf/bin:/Users/Eliot/.espressif/tools/xtensa-esp-elf-gdb/16.3_20250913/xtensa-esp-elf-gdb/bin:/Users/Eliot/.espressif/tools/xtensa-esp-elf/esp-14.2.0_20251107/xtensa-esp-elf/bin:/Users/Eliot/.espressif/tools/xtensa-esp-elf/esp-14.2.0_20251107/xtensa-esp-elf/xtensa-esp-elf/bin:/Users/Eliot/.espressif/tools/python/v5.5.2/venv/bin
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:06:15.947
+!MESSAGE Updating environment variables with key:IDF_TOOLS_PATH value:/Users/Eliot/.espressif/tools
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:06:15.948
+!MESSAGE Updating environment variables with key:SYSTEM_PATH value:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin:/opt/local/bin:/opt/local/sbin:/Users/Eliot/.espressif/tools
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:06:15.949
+!MESSAGE Updating environment variables with key:OPENOCD_SCRIPTS value:/Users/Eliot/.espressif/tools/openocd-esp32/v0.12.0-esp32-20250707/openocd-esp32/share/openocd/scripts
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:06:15.949
+!MESSAGE Updating environment variables with key:IDF_PATH value:/Users/Eliot/.espressif/v5.5.2/esp-idf
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:06:15.950
+!MESSAGE Updating environment variables with key:ESP_IDF_VERSION value:5.5
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:06:15.950
+!MESSAGE Updating environment variables with key:IDF_PYTHON_ENV_PATH value:/Users/Eliot/.espressif/tools/python/v5.5.2/venv
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:06:15.951
+!MESSAGE Updating environment variables with key:ESP_ROM_ELF_DIR value:/Users/Eliot/.espressif/tools/esp-rom-elfs/20241011
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:06:15.951
+!MESSAGE Updating environment variables with key:PATH value:/Users/Eliot/.espressif/tools/esp-clang/esp-19.1.2_20250312/esp-clang/bin:/Users/Eliot/.espressif/tools/esp-rom-elfs/20241011/:/Users/Eliot/.espressif/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin:/Users/Eliot/.espressif/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/esp32ulp-elf/bin:/Users/Eliot/.espressif/tools/openocd-esp32/v0.12.0-esp32-20250707/openocd-esp32/bin:/Users/Eliot/.espressif/tools/riscv32-esp-elf-gdb/16.3_20250913/riscv32-esp-elf-gdb/bin:/Users/Eliot/.espressif/tools/riscv32-esp-elf/esp-14.2.0_20251107/riscv32-esp-elf/bin:/Users/Eliot/.espressif/tools/riscv32-esp-elf/esp-14.2.0_20251107/riscv32-esp-elf/riscv32-esp-elf/bin:/Users/Eliot/.espressif/tools/xtensa-esp-elf-gdb/16.3_20250913/xtensa-esp-elf-gdb/bin:/Users/Eliot/.espressif/tools/xtensa-esp-elf/esp-14.2.0_20251107/xtensa-esp-elf/bin:/Users/Eliot/.espressif/tools/xtensa-esp-elf/esp-14.2.0_20251107/xtensa-esp-elf/xtensa-esp-elf/bin:/Users/Eliot/.espressif/tools/python/v5.5.2/venv/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin:/opt/local/bin:/opt/local/sbin:/Users/Eliot/.espressif/tools
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:06:15.952
+!MESSAGE Updating environment variables with key:IDF_COMPONENT_MANAGER value:1
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:06:15.953
+!MESSAGE Updating environment variables with key:IDF_MAINTAINER value:1
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:06:15.953
+!MESSAGE Updating environment variables with key:ESP_IDF_EIM_ID value:esp-idf-c8ef2661dbf94da59fd6498bcf29175e
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:06:15.954
+!MESSAGE Updating environment variables with key:PYTHON_EXE_PATH value:/Users/Eliot/.espressif/tools/python/v5.5.2/venv/bin/python
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:06:15.955
+!MESSAGE Setting up toolchains
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:06:15.955
+!MESSAGE Executing:[/Users/Eliot/.espressif/tools/python/v5.5.2/venv/bin/python, /Users/Eliot/.espressif/v5.5.2/esp-idf/tools/idf.py, --list-targets]
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:06:17.054
+!MESSAGE esp32
+esp32s2
+esp32c3
+esp32s3
+esp32c2
+esp32c6
+esp32h2
+esp32p4
+esp32c5
+esp32c61
+
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:06:17.061
+!MESSAGE Successfully read 10 supported targets and 3 preview targets
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:06:17.062
+!MESSAGE Dynamically loaded 13 toolchain elements from ESP-IDF
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:06:17.068
+!MESSAGE Successfully read 10 supported targets and 3 preview targets
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:06:17.068
+!MESSAGE Dynamically loaded 13 toolchain elements from ESP-IDF
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:06:17.072
+!MESSAGE Initializing toolchain...
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:06:17.073
+!MESSAGE idf_tools.py path: /Users/Eliot/.espressif/v5.5.2/esp-idf/tools/idf_tools.py
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:06:17.073
+!MESSAGE [/Users/Eliot/.espressif/tools/python/v5.5.2/venv/bin/python, /Users/Eliot/.espressif/v5.5.2/esp-idf/tools/idf_tools.py, export, --format=key-value]
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:06:17.935
+!MESSAGE idf_tools.py export output: Not using an unsupported version of tool esp-clang found in PATH: unknown. To use it, run '/Users/Eliot/.espressif/tools/python/v5.5.2/venv/bin/python /Users/Eliot/.espressif/v5.5.2/esp-idf/tools/idf_tools.py export --prefer-system'
+WARNING: The following issue occurred while accessing the ESP-IDF version file in the Python environment: [Errno 2] No such file or directory: '/Users/Eliot/.espressif/python_env/idf5.5_py3.14_env/idf_version.txt'. (Diagnostic information. It can be ignored.)
+OPENOCD_SCRIPTS=/Users/Eliot/.espressif/tools/openocd-esp32/v0.12.0-esp32-20250707/openocd-esp32/share/openocd/scripts
+ESP_ROM_ELF_DIR=/Users/Eliot/.espressif/tools/esp-rom-elfs/20241011/
+ESP_IDF_VERSION=5.5
+PATH=/Users/Eliot/.espressif/tools/xtensa-esp-elf-gdb/16.3_20250913/xtensa-esp-elf-gdb/bin:/Users/Eliot/.espressif/tools/riscv32-esp-elf-gdb/16.3_20250913/riscv32-esp-elf-gdb/bin:/Users/Eliot/.espressif/tools/xtensa-esp-elf/esp-14.2.0_20251107/xtensa-esp-elf/bin:/Users/Eliot/.espressif/tools/esp-clang/esp-19.1.2_20250312/esp-clang/bin:/Users/Eliot/.espressif/tools/riscv32-esp-elf/esp-14.2.0_20251107/riscv32-esp-elf/bin:/Users/Eliot/.espressif/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin:/Users/Eliot/.espressif/tools/openocd-esp32/v0.12.0-esp32-20250707/openocd-esp32/bin:/Users/Eliot/.espressif/v5.5.2/esp-idf/tools:$PATH
+IDF_DEACTIVATE_FILE_PATH=/var/folders/0q/x3gycq9130gfzkff9939qg7c0000gp/T/tmpkc8i_kpnidf_99765
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:06:17.935
+!MESSAGE PATH: /Users/Eliot/.espressif/tools/xtensa-esp-elf-gdb/16.3_20250913/xtensa-esp-elf-gdb/bin:/Users/Eliot/.espressif/tools/riscv32-esp-elf-gdb/16.3_20250913/riscv32-esp-elf-gdb/bin:/Users/Eliot/.espressif/tools/xtensa-esp-elf/esp-14.2.0_20251107/xtensa-esp-elf/bin:/Users/Eliot/.espressif/tools/esp-clang/esp-19.1.2_20250312/esp-clang/bin:/Users/Eliot/.espressif/tools/riscv32-esp-elf/esp-14.2.0_20251107/riscv32-esp-elf/bin:/Users/Eliot/.espressif/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin:/Users/Eliot/.espressif/tools/openocd-esp32/v0.12.0-esp32-20250707/openocd-esp32/bin:/Users/Eliot/.espressif/v5.5.2/esp-idf/tools:$PATH
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:06:17.935
+!MESSAGE [/Users/Eliot/.espressif/tools/xtensa-esp-elf-gdb/16.3_20250913/xtensa-esp-elf-gdb/bin:/Users/Eliot/.espressif/tools/riscv32-esp-elf-gdb/16.3_20250913/riscv32-esp-elf-gdb/bin:/Users/Eliot/.espressif/tools/xtensa-esp-elf/esp-14.2.0_20251107/xtensa-esp-elf/bin:/Users/Eliot/.espressif/tools/esp-clang/esp-19.1.2_20250312/esp-clang/bin:/Users/Eliot/.espressif/tools/riscv32-esp-elf/esp-14.2.0_20251107/riscv32-esp-elf/bin:/Users/Eliot/.espressif/tools/esp32ulp-elf/2.38_20240113/esp32ulp-elf/bin:/Users/Eliot/.espressif/tools/openocd-esp32/v0.12.0-esp32-20250707/openocd-esp32/bin:/Users/Eliot/.espressif/v5.5.2/esp-idf/tools:$PATH]
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:06:17.975
+!MESSAGE Copying OpenOCD Rules
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:06:17.975
+!MESSAGE Applying Clangd Preferences
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:06:17.988
+!MESSAGE Tools Setup complete
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:07:33.775
+!MESSAGE IDF path /Users/Eliot/.espressif/v5.5.2/esp-idf
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:07:33.831
+!MESSAGE IDF path /Users/Eliot/.espressif/v5.5.2/esp-idf
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:07:33.856
+!MESSAGE Successfully read 10 supported targets and 3 preview targets
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:07:34.688
+!MESSAGE ESP-IDF v5.5.2-dirty
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:07:49.292
+!MESSAGE Source Template path:/Users/Eliot/.espressif/v5.5.2/esp-idf/examples/get-started/blink
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:07:49.357
+!MESSAGE Project Name:: blink
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:07:49.358
+!MESSAGE Project:: P/blink
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:07:49.510
+!MESSAGE /Users/Eliot/Desktop/Test_ESP32_Sketch/blink/build/project_description.json could not find
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:07:49.513
+!MESSAGE Project Name:: blink
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:07:49.513
+!MESSAGE Project:: P/blink
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:07:49.582
+!MESSAGE Open On-Chip Debugger v0.12.0-esp32-20250707 (2025-07-06-17:36)
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:07:49.627
+!MESSAGE Successfully read 10 supported targets and 3 preview targets
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:07:49.628
+!MESSAGE Dynamically loaded 13 toolchain elements from ESP-IDF
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:07:55.682
+!MESSAGE /Users/Eliot/Desktop/Test_ESP32_Sketch/blink/build/project_description.json could not find
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:07:55.682
+!MESSAGE /Users/Eliot/Desktop/Test_ESP32_Sketch/blink/build/project_description.json could not find
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:07:58.390
+!MESSAGE /Users/Eliot/Desktop/Test_ESP32_Sketch/blink/build/project_description.json could not find
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:07:58.391
+!MESSAGE /Users/Eliot/Desktop/Test_ESP32_Sketch/blink/build/project_description.json could not find
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:08:01.016
+!MESSAGE /Users/Eliot/Desktop/Test_ESP32_Sketch/blink/build/project_description.json could not find
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:08:01.017
+!MESSAGE /Users/Eliot/Desktop/Test_ESP32_Sketch/blink/build/project_description.json could not find
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:08:01.020
+!MESSAGE /Users/Eliot/.espressif/v5.5.2/esp-idf/tools/idf.py -p  flash
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:08:04.296
+!MESSAGE Successfully read 10 supported targets and 3 preview targets
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:08:04.297
+!MESSAGE Dynamically loaded 13 toolchain elements from ESP-IDF
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:08:05.540
+!MESSAGE Successfully read 10 supported targets and 3 preview targets
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:08:05.540
+!MESSAGE Dynamically loaded 13 toolchain elements from ESP-IDF
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:08:05.794
+!MESSAGE esp_detect_config.py JSON output: {"version": "1.0", "targets": [{"id": "esp32", "name": "ESP32", "idcode": "0x120034e5", "ocdid": "0x0733bff2"}, {"id": "esp32s2", "name": "ESP32-S2", "idcode": "0x120034e5", "ocdid": "0x03339fd2"}, {"id": "esp32s3", "name": "ESP32-S3", "idcode": "0x120034e5", "ocdid": "0x0b339fd2"}, {"id": "esp32c2", "name": "ESP32-C2", "idcode": "0x0000cc25"}, {"id": "esp32c3", "name": "ESP32-C3", "idcode": "0x00005c25"}, {"id": "esp32c5", "name": "ESP32-C5", "idcode": "0x00017c25"}, {"id": "esp32c6", "name": "ESP32-C6", "idcode": "0x0000dc25"}, {"id": "esp32h2", "name": "ESP32-H2", "idcode": "0x00010c25"}, {"id": "esp32p4", "name": "ESP32-P4", "idcode": "0x00012c25"}, {"id": "esp32h4", "name": "ESP32-H4", "idcode": "0x0001cc25"}], "boards": [], "options": [{"name": "ESP_FLASH_VOLTAGE", "values": ["default", "3.3", "1.8"], "description": "Flash voltage", "type": "choice", "targets": ["esp32"]}, {"name": "ESP_RTOS", "values": ["default", "none", "FreeRTOS"], "description": "RTOS support", "type": "choice"}, {"name": "ESP_FLASH_SIZE", "values": ["default", "0", "auto"], "description": "Flash size", "type": "choice_edit"}]}
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:08:07.932
+!MESSAGE Successfully read 10 supported targets and 3 preview targets
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:08:07.933
+!MESSAGE Dynamically loaded 13 toolchain elements from ESP-IDF
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:08:07.934
+!MESSAGE Successfully read 10 supported targets and 3 preview targets
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:08:07.935
+!MESSAGE Dynamically loaded 13 toolchain elements from ESP-IDF
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:08:07.983
+!MESSAGE Project Name:: blink
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:08:07.984
+!MESSAGE Project:: P/blink
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:08:07.985
+!MESSAGE sdkconfig.json file could not find /Users/Eliot/Desktop/Test_ESP32_Sketch/blink/build/config/sdkconfig.json
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:08:14.716
+!MESSAGE /Users/Eliot/Desktop/Test_ESP32_Sketch/blink/build/project_description.json could not find
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:08:14.716
+!MESSAGE /Users/Eliot/Desktop/Test_ESP32_Sketch/blink/build/project_description.json could not find
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:08:14.720
+!MESSAGE /Users/Eliot/.espressif/v5.5.2/esp-idf/tools/idf.py -p  flash
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:08:16.897
+!MESSAGE Successfully read 10 supported targets and 3 preview targets
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:08:16.897
+!MESSAGE Dynamically loaded 13 toolchain elements from ESP-IDF
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:08:16.903
+!MESSAGE Successfully read 10 supported targets and 3 preview targets
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:08:16.904
+!MESSAGE Dynamically loaded 13 toolchain elements from ESP-IDF
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:08:17.079
+!MESSAGE esp_detect_config.py JSON output: {"version": "1.0", "targets": [{"id": "esp32", "name": "ESP32", "idcode": "0x120034e5", "ocdid": "0x0733bff2"}, {"id": "esp32s2", "name": "ESP32-S2", "idcode": "0x120034e5", "ocdid": "0x03339fd2"}, {"id": "esp32s3", "name": "ESP32-S3", "idcode": "0x120034e5", "ocdid": "0x0b339fd2"}, {"id": "esp32c2", "name": "ESP32-C2", "idcode": "0x0000cc25"}, {"id": "esp32c3", "name": "ESP32-C3", "idcode": "0x00005c25"}, {"id": "esp32c5", "name": "ESP32-C5", "idcode": "0x00017c25"}, {"id": "esp32c6", "name": "ESP32-C6", "idcode": "0x0000dc25"}, {"id": "esp32h2", "name": "ESP32-H2", "idcode": "0x00010c25"}, {"id": "esp32p4", "name": "ESP32-P4", "idcode": "0x00012c25"}, {"id": "esp32h4", "name": "ESP32-H4", "idcode": "0x0001cc25"}], "boards": [], "options": [{"name": "ESP_FLASH_VOLTAGE", "values": ["default", "3.3", "1.8"], "description": "Flash voltage", "type": "choice", "targets": ["esp32"]}, {"name": "ESP_RTOS", "values": ["default", "none", "FreeRTOS"], "description": "RTOS support", "type": "choice"}, {"name": "ESP_FLASH_SIZE", "values": ["default", "0", "auto"], "description": "Flash size", "type": "choice_edit"}]}
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:09:13.000
+!MESSAGE Successfully read 10 supported targets and 3 preview targets
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:09:13.001
+!MESSAGE Dynamically loaded 13 toolchain elements from ESP-IDF
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:09:13.002
+!MESSAGE Successfully read 10 supported targets and 3 preview targets
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:09:13.002
+!MESSAGE Dynamically loaded 13 toolchain elements from ESP-IDF
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:09:13.061
+!MESSAGE Project Name:: blink
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:09:13.062
+!MESSAGE Project:: P/blink
+
+!ENTRY com.espressif.idf.core 1 0 2026-02-15 13:09:13.062
+!MESSAGE sdkconfig.json file could not find /Users/Eliot/Desktop/Test_ESP32_Sketch/blink/build/config/sdkconfig.json

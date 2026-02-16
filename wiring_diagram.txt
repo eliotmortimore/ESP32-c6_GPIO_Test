@@ -1,0 +1,37 @@
+ESP32-C6 "Smart Dimmer" Wiring Guide
+====================================
+
+Follow these instructions to connect your components.
+WARNING: The ESP32-C6 uses 3.3V logic. Do NOT connect components to 5V!
+
+1. LED (Output)
+   - Connect the Long Leg (+) of the LED to GPIO 4.
+   - Connect the Short Leg (-) of the LED to a 220Ω (or similar) Resistor.
+   - Connect the other end of the Resistor to GND.
+
+   [GPIO 4] ---- [Long Leg] LED [Short Leg] ---- [Resistor] ---- [GND]
+
+2. Push Button (Input)
+   - Connect one side of the Button to GPIO 5.
+   - Connect the other side of the Button to GND.
+   - (We will use the internal pull-up resistor in code, so no extra resistor needed here).
+
+   [GPIO 5] ---- [Button] ---- [GND]
+
+3. Potentiometer (Analog Control)
+   - Connect the Left Leg to GND.
+   - Connect the Right Leg to 3V3 (3.3V).
+   - Connect the Middle Leg (Wiper) to GPIO 0.
+
+   [GND]      [GPIO 0]    [3V3]
+     |           |          |
+    (Left)    (Middle)    (Right)
+       \__________|__________/
+           Potentiometer
+
+------------------------------------
+Pin Summary:
+- GPIO 4: LED (Output)
+- GPIO 5: Button (Input)
+- GPIO 0: Potentiometer (Analog Input)
+------------------------------------

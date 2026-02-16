@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"name": "Blink",
+			"path": "../../Documents/PlatformIO/Projects/Blink"
+		}
+	],
+	"settings": {}
+}
